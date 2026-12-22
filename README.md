@@ -18,8 +18,6 @@ Everything has a core.
 
 I'm an architect exploring software, automation and intelligent systems. ArchKernel is my independent workspace for experiments that turn real-world friction into useful tools.
 
-The mark began with an accidental printer glitch. Displaced geometry and exposed colour layers revealed a new way to see the structure underneath. That is the idea behind this space: unexpected results are information, not just errors.
-
 ## `02 / What I'm exploring`
 
 - CAD, design and construction workflow automation
